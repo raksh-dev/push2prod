@@ -1,0 +1,23 @@
+{
+  "name": "jenkins-docker-cicd-demo",
+  "version": "1.0.0",
+  "description": "Simple web app used to demonstrate a Jenkins Declarative Pipeline with Docker deployment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --ci --reporters=default --reporters=jest-junit",
+    "lint": "echo \"(placeholder) lint passed\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-junit": "^16.0.0",
+    "supertest": "^7.0.0"
+  },
+  "jest-junit": {
+    "outputDirectory": "test-results",
+    "outputName": "junit.xml"
+  }
+}

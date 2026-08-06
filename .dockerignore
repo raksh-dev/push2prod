@@ -1,0 +1,8 @@
+**/node_modules
+**/test-results
+**/*.test.js
+app/tests
+.git
+Jenkinsfile
+*.md
+dist
